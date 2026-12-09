@@ -595,7 +595,7 @@ function summaryText() {
 function paintBar() {
   const count = countOf(S);
   barCount.textContent = String(count);
-  barHint.textContent = sending ? "Sending to Omar. This can take up to a minute." : count ? summaryText() : "Select at least one image";
+  barHint.textContent = sending ? "Sending to Omar. This can take up to two minutes, so please keep this page open." : count ? summaryText() : "Select at least one image";
   barSubmit.disabled = !count || sending;
   barSubmit.textContent = sending ? "Sending" : "Submit";
 }
@@ -1026,8 +1026,8 @@ async function makeSheetForEmail(P) {
 }
 
 /* ---------- submit ---------- */
-const SEND_MS = 20000;   // attachment request: base time limit, plus 10 s per MB of PDF
-const LINKS_MS = 12000;  // links-only request
+const SEND_MS = 150000;  // attachment request: the relay often takes 60-70 s to answer when a PDF is attached
+const LINKS_MS = 30000;  // links-only request
 const subjectLine = (P) => `Adada & Kabbani · Website page images selected by ${USER}: ` + MAN.pages.map((p) => `${p.title} ${(P.sel[p.slug] || []).length}`).join(", ");
 async function sendEmail(P, pdf) {
   const fields = {
@@ -1047,7 +1047,7 @@ async function sendEmail(P, pdf) {
   fields["Submitted"] = new Date().toLocaleString("en-GB", { timeZone: "Asia/Riyadh" }) + " (Riyadh time)";
   const read = async (response) => {
     const data = await response.json().catch(() => null);
-    return { ok: response.ok && !!data && String(data.success) === "true", message: String((data && data.message) || response.status) };
+    return { ok: response.ok && (!data || String(data.success) === "true"), message: String((data && data.message) || response.status) };
   };
   const post = async (body, headers, ms) => {
     const ctl = new AbortController();
@@ -1064,7 +1064,7 @@ async function sendEmail(P, pdf) {
     first = await post(form, { Accept: "application/json" }, SEND_MS + Math.round((pdf.size / 1e6) * 10000));
     if (first.ok) return { ok: true, how: "attachment" };
   }
-  const second = await post(JSON.stringify(fields), { "Content-Type": "application/json", Accept: "application/json" }, first && first.message === "timeout" ? 8000 : LINKS_MS);
+  const second = await post(JSON.stringify(fields), { "Content-Type": "application/json", Accept: "application/json" }, LINKS_MS);
   return { ok: second.ok, how: "links", message: second.message, first: first && first.message };
 }
 async function submit() {
