@@ -1,0 +1,1210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#E6DED3">
+<title>Adada &amp; Kabbani · Images for the website pages</title>
+<style>
+/* Adada & Kabbani project image approval. Frosted-glass panels over a blurred
+   atrium photograph; one section per project; a floating glass bar with Submit. */
+:root {
+  --ink-deep: #2b2523;
+  --ink: #49413e;
+  --mute: #6a6461;
+  --oxblood: #922133;
+  --oxblood-deep: #741a28;
+  --ok: #2e6a4b;
+  --ok-deep: #235239;
+  --glass: rgba(255, 255, 255, 0.42);
+  --glass-line: rgba(255, 255, 255, 0.7);
+  --glass-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.75), 0 12px 36px rgba(43, 37, 35, 0.10);
+  --font: Optima, "Optima Nova", Candara, "Segoe UI", "Gill Sans", "Trebuchet MS", sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { background: #e6ded3; }
+body {
+  margin: 0;
+  min-height: 100dvh;
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.45;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: -1;
+  background: #e6ded3 url(bg-land.jpg) center / cover no-repeat;
+}
+@media (max-aspect-ratio: 1/1) { body::before { background-image: url(bg-port.jpg); } }
+button, input { font: inherit; }
+:focus-visible { outline: 2px solid var(--oxblood); outline-offset: 2px; }
+[hidden] { display: none !important; }
+
+.glass { background: var(--glass); border: 1px solid var(--glass-line); box-shadow: var(--glass-shadow); }
+.logo { display: block; height: 30px; width: auto; }
+.title { margin: 0; font-size: clamp(30px, 5vw, 40px); font-weight: 400; line-height: 1.1; color: var(--ink-deep); text-wrap: balance; }
+.lede { margin: 0; font-size: 15.5px; color: var(--mute); max-width: 66ch; }
+.error { margin: 0; color: var(--oxblood); font-size: 14.5px; }
+
+/* buttons */
+.primary, .submit {
+  border: 0; border-radius: 999px; background: var(--oxblood); color: #fff; cursor: pointer;
+  letter-spacing: 0.18em; text-transform: uppercase;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 8px 20px rgba(146, 33, 51, 0.28);
+}
+.primary { height: 54px; padding: 0 28px; font-size: 14px; }
+.primary:disabled, .submit:disabled { opacity: 0.45; cursor: default; box-shadow: none; }
+.ghost, .all {
+  border-radius: 999px; border: 1px solid rgba(73, 65, 62, 0.28); background: rgba(255, 255, 255, 0.5);
+  color: var(--ink-deep); cursor: pointer; text-transform: uppercase; white-space: nowrap;
+}
+.ghost { height: 50px; padding: 0 26px; font-size: 13px; letter-spacing: 0.16em; }
+.all { height: 42px; padding: 0 20px; font-size: 12px; letter-spacing: 0.16em; }
+
+/* passcode, sent */
+.center { min-height: 100dvh; display: flex; align-items: center; justify-content: center; padding: 32px 16px; }
+.card { width: 100%; max-width: 460px; display: flex; flex-direction: column; align-items: flex-start; padding: 40px; border-radius: 28px; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.75), 0 24px 64px rgba(43, 37, 35, 0.14); }
+.card .logo { height: 34px; }
+.card .title { margin-top: 28px; font-size: clamp(30px, 6vw, 36px); }
+.card .lede { margin-top: 10px; font-size: 16px; }
+.gate { align-self: stretch; display: flex; flex-direction: column; gap: 10px; margin-top: 26px; }
+.label { font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--mute); }
+.input {
+  height: 54px; padding: 0 16px; border-radius: 16px; border: 1px solid rgba(73, 65, 62, 0.24);
+  background: rgba(255, 255, 255, 0.62); box-shadow: inset 0 1px 2px rgba(43, 37, 35, 0.06);
+  font-size: 18px; color: var(--ink-deep); outline: none;
+}
+.input:focus { border-color: var(--oxblood); }
+.gate .primary { margin-top: 8px; }
+.done-mark {
+  margin-top: 32px; width: 64px; height: 64px; border-radius: 999px; background: var(--ok); color: #fff;
+  display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 28px rgba(46, 106, 75, 0.35);
+}
+.card .ghost { margin-top: 28px; }
+a.ghost { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+.stack { align-self: stretch; display: flex; flex-direction: column; gap: 10px; margin-top: 22px; }
+.stack .ghost, .card .stack .ghost { margin-top: 0; height: 50px; }
+.sheet-text { margin-top: 18px; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 13.5px; }
+.note.small { margin-top: 14px; font-size: 13px; line-height: 1.45; }
+.note { margin: 0; color: var(--mute); }
+
+/* selection */
+.wrap { max-width: 1212px; margin-inline: auto; padding: 32px 16px 150px; }
+.head { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; padding: 24px 32px; border-radius: 28px; }
+.head-main { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.head-main .logo { margin-bottom: 10px; }
+.head-side { flex: none; display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
+.who { margin: 0; font-size: 13.5px; color: var(--mute); white-space: nowrap; }
+.who b { font-weight: 400; color: var(--ink-deep); }
+.linkbtn {
+  padding: 0; border: 0; background: none; color: var(--ink-deep); font: inherit; cursor: pointer;
+  text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(73, 65, 62, 0.4);
+}
+.linkbtn:hover { color: var(--oxblood); text-decoration-color: currentColor; }
+.chip {
+  flex: none; padding: 7px 14px; border-radius: 999px; background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.8); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+.section { margin-top: 36px; scroll-margin-top: 16px; }
+.sec-head { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 16px 16px 16px 26px; border-radius: 22px; margin-bottom: 16px; }
+.sec-titles { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.eyebrow { margin: 0; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--mute); font-variant-numeric: tabular-nums; }
+.sec-name { margin: 0; font-size: 24px; line-height: 1.15; font-weight: 400; color: var(--ink-deep); text-wrap: balance; }
+.sec-side { flex: none; display: flex; align-items: center; gap: 16px; }
+.sec-count { font-size: 14px; color: var(--mute); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+.grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.tile { position: relative; display: flex; flex-direction: column; gap: 8px; min-width: 0; padding: 8px; border-radius: 20px; }
+.tile[data-other="1"] { box-shadow: 0 0 0 2px var(--ring1), var(--glass-shadow); }
+.tile[data-other="2"] { box-shadow: 0 0 0 2px var(--ring1), 0 0 0 4px var(--ring2), var(--glass-shadow); }
+.tile[data-on="true"] { box-shadow: 0 0 0 2px var(--ok), var(--glass-shadow); }
+.marks { position: absolute; left: 8px; right: 8px; bottom: 8px; display: flex; flex-wrap: wrap; gap: 4px; pointer-events: none; }
+.mark {
+  display: inline-flex; align-items: center; gap: 4px; max-width: 100%; padding: 3px 9px 3px 7px; border-radius: 999px;
+  color: #fff; font-size: 11.5px; line-height: 1.3; letter-spacing: 0.02em; white-space: nowrap; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+}
+.mark .mi { display: inline-flex; }
+.mark .mi svg { width: 11px; height: 11px; }
+.legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin: 4px 0 0; font-size: 13.5px; color: var(--mute); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; color: var(--ink-deep); }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; }
+.next-forms { align-self: stretch; margin-top: 26px; padding-top: 18px; border-top: 1px solid rgba(73, 65, 62, 0.18); display: flex; flex-direction: column; gap: 10px; }
+.next-forms a { color: var(--ink-deep); font-size: 16px; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: rgba(73, 65, 62, 0.35); }
+.next-forms a:hover { color: var(--oxblood); text-decoration-color: currentColor; }
+.pic {
+  position: relative; display: block; width: 100%; aspect-ratio: 4 / 3; padding: 0; border: 0;
+  border-radius: 13px; overflow: hidden; background: rgba(255, 255, 255, 0.3); cursor: zoom-in;
+}
+div.pic { cursor: default; }
+.pic img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: contain; }
+.num {
+  position: absolute; top: 8px; left: 8px; padding: 3px 8px; border-radius: 999px; background: rgba(255, 255, 255, 0.8);
+  font-size: 12px; letter-spacing: 0.06em; color: var(--ink-deep); font-variant-numeric: tabular-nums;
+}
+.tick {
+  position: absolute; top: 8px; right: 8px; width: 24px; height: 24px; border-radius: 999px; background: var(--ok);
+  color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(46, 106, 75, 0.35);
+}
+.tick svg { width: 13px; height: 13px; }
+.approve {
+  height: 44px; width: 100%; display: flex; align-items: center; justify-content: center; gap: 6px;
+  border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.8); background: rgba(255, 255, 255, 0.5);
+  color: var(--ink-deep); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; cursor: pointer;
+}
+.approve[aria-pressed="true"] { background: var(--ok); border-color: var(--ok); color: #fff; }
+.approve svg { width: 14px; height: 14px; }
+
+@media (min-width: 720px) {
+  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .tile { gap: 10px; padding: 10px; border-radius: 22px; }
+  .pic { border-radius: 14px; }
+  .num { top: 10px; left: 10px; padding: 4px 10px; font-size: 13px; }
+  .tick { top: 10px; right: 10px; width: 28px; height: 28px; }
+  .tick svg { width: 14px; height: 14px; }
+  .approve { height: 46px; gap: 8px; font-size: 13px; letter-spacing: 0.16em; }
+}
+@media (min-width: 1040px) { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; } }
+@media (max-width: 719px) {
+  .marks { left: 6px; right: 6px; bottom: 6px; }
+  .mark { font-size: 10.5px; padding: 2px 7px 2px 6px; }
+  .marks .mark .pre { display: none; }
+  .marks .mark .w { text-transform: capitalize; }
+  .legend { font-size: 12.5px; }
+  .wrap { padding: 14px 14px 120px; }
+  .head { flex-direction: column; align-items: flex-start; gap: 12px; padding: 20px; border-radius: 24px; }
+  .head-side { align-items: flex-start; gap: 10px; }
+  .head-main { gap: 6px; }
+  .head-main .logo { height: 26px; margin-bottom: 8px; }
+  .title { font-size: 28px; }
+  .lede { font-size: 14px; }
+  .chip { font-size: 11px; padding: 6px 12px; }
+  .section { margin-top: 28px; }
+  .sec-head { flex-direction: column; align-items: stretch; gap: 12px; padding: 16px 16px 16px 18px; margin-bottom: 12px; }
+  .sec-name { font-size: 21px; }
+  .sec-side { justify-content: space-between; }
+  .card { padding: 28px 24px; border-radius: 26px; }
+  .card .logo { height: 30px; }
+  .card .title { margin-top: 24px; }
+  .card .lede { font-size: 15px; }
+  .card .ghost { align-self: stretch; }
+}
+
+/* bottom bar */
+.bar {
+  position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom, 0px)); z-index: 20;
+  width: min(1180px, calc(100% - 28px)); transform: translateX(-50%);
+  padding: 12px 12px 12px 28px; border-radius: 24px;
+  background: rgba(255, 255, 255, 0.86); border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85), 0 16px 40px rgba(43, 37, 35, 0.18);
+}
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .bar { background: rgba(255, 255, 255, 0.72); -webkit-backdrop-filter: blur(26px) saturate(160%); backdrop-filter: blur(26px) saturate(160%); }
+}
+.bar-in { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.count { margin: 0; min-width: 0; font-size: 15px; color: var(--ink); font-variant-numeric: tabular-nums; }
+.count strong { font-size: 28px; font-weight: 400; line-height: 1; color: var(--ink-deep); }
+.count small { display: block; margin-top: 3px; font-size: 12.5px; color: var(--mute); }
+.submit { flex: none; height: 52px; padding: 0 44px; font-size: 14px; }
+.bar .error { margin-top: 8px; font-size: 13.5px; }
+.bar .fallback { margin: 6px 0 0; font-size: 13px; color: var(--ink-deep); overflow-wrap: anywhere; user-select: all; }
+@media (max-width: 719px) {
+  .bar { bottom: calc(14px + env(safe-area-inset-bottom, 0px)); padding: 10px 10px 10px 20px; border-radius: 22px; }
+  .count { font-size: 13.5px; }
+  .count strong { font-size: 24px; }
+  .count small { font-size: 11.5px; }
+  .submit { height: 48px; padding: 0 24px; font-size: 13px; letter-spacing: 0.16em; }
+}
+
+/* image viewer */
+.viewer {
+  position: fixed; inset: 0; z-index: 40; display: flex; flex-direction: column; color: #fff;
+  background: rgba(28, 24, 22, 0.9);
+}
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .viewer { background: rgba(28, 24, 22, 0.84); -webkit-backdrop-filter: blur(30px) saturate(120%); backdrop-filter: blur(30px) saturate(120%); }
+}
+.viewer-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: calc(24px + env(safe-area-inset-top, 0px)) 32px 0; }
+.vleft { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; min-width: 0; }
+.vmarks { display: flex; gap: 6px; flex-wrap: wrap; }
+.vchip {
+  padding: 9px 18px; border-radius: 999px; background: rgba(255, 255, 255, 0.10); border: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 14px; letter-spacing: 0.1em; font-variant-numeric: tabular-nums;
+}
+.vbtn {
+  height: 56px; display: flex; align-items: center; justify-content: center; gap: 10px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.10); border: 1px solid rgba(255, 255, 255, 0.18); color: #fff;
+  font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer;
+}
+.vbtn:disabled { opacity: 0.3; cursor: default; }
+.vclose { height: 42px; padding: 0 22px; font-size: 13px; }
+.vapprove[aria-pressed="false"] { background: #fff; border-color: #fff; color: var(--ink-deep); }
+.vapprove[aria-pressed="true"] { background: var(--ok); border-color: var(--ok); box-shadow: 0 8px 24px rgba(46, 106, 75, 0.35); }
+.viewer-stage { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 20px 32px 16px; }
+.viewer-stage img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 18px; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45); }
+.vproject { margin: 0 auto; padding: 0 16px 14px; max-width: 640px; text-align: center; font-size: 14px; letter-spacing: 0.04em; color: rgba(255, 255, 255, 0.8); }
+.viewer-ctl {
+  display: grid; grid-template-columns: 64px minmax(0, 1fr) 64px; gap: 10px; width: min(560px, 100%);
+  margin: 0 auto; padding: 0 16px calc(32px + env(safe-area-inset-bottom, 0px));
+}
+@media (max-width: 719px) {
+  .viewer-top { padding: calc(16px + env(safe-area-inset-top, 0px)) 16px 0; }
+  .vchip { padding: 8px 14px; font-size: 13px; }
+  .vclose { height: 40px; padding: 0 18px; font-size: 12px; }
+  .viewer-stage { padding: 16px; }
+  .viewer-stage img { border-radius: 14px; }
+  .vproject { font-size: 13px; padding-bottom: 12px; }
+  .viewer-ctl { grid-template-columns: 52px minmax(0, 1fr) 52px; padding-bottom: calc(28px + env(safe-area-inset-bottom, 0px)); }
+  .vbtn { height: 52px; font-size: 13px; }
+  .vclose { height: 40px; }
+}
+
+/* approved images (link in the email) */
+.res-head { align-items: flex-end; }
+.numbers {
+  align-self: stretch; margin: 8px 0 0; padding: 12px 16px; border-radius: 14px; background: rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.75); font-size: 14px; line-height: 1.6; color: var(--ink-deep);
+  font-variant-numeric: tabular-nums; user-select: all;
+}
+.numbers p { margin: 0; }
+.numbers b { font-weight: 400; color: var(--mute); }
+.actions { flex: none; width: 300px; display: flex; flex-direction: column; align-items: stretch; gap: 10px; }
+.actions .primary { height: 52px; font-size: 13px; letter-spacing: 0.12em; }
+.actions .ghost { height: 48px; font-size: 13px; letter-spacing: 0.14em; }
+.cap { padding: 0 6px 4px; min-width: 0; }
+.cap b { display: block; font-weight: 400; font-size: 17px; color: var(--ink-deep); font-variant-numeric: tabular-nums; }
+.cap span { display: block; margin-top: 2px; font-size: 11.5px; line-height: 1.35; color: var(--mute); overflow-wrap: anywhere; }
+@media (max-width: 719px) {
+  .actions { width: 100%; }
+  .cap b { font-size: 15px; }
+  .cap span { font-size: 10.5px; }
+}
+
+@media (hover: hover) {
+  .primary:hover, .submit:hover { background: var(--oxblood-deep); }
+  .approve:hover { background: rgba(255, 255, 255, 0.78); }
+  .approve[aria-pressed="true"]:hover { background: var(--ok-deep); }
+  .ghost:hover, .all:hover { background: rgba(255, 255, 255, 0.78); }
+  .vbtn:hover:not(:disabled) { background: rgba(255, 255, 255, 0.18); }
+  .vapprove[aria-pressed="false"]:hover { background: #f1ede7; }
+  .vapprove[aria-pressed="true"]:hover { background: var(--ok-deep); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .approve, .primary, .submit, .ghost, .all, .vbtn { transition: background-color 120ms ease, color 120ms ease, border-color 120ms ease; }
+}
+
+/* website pages: tabs, hero star, order numbers */
+.tabs {
+  position: sticky; top: 12px; z-index: 15; margin-top: 20px;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; padding: 6px; border-radius: 24px;
+  background: rgba(255, 255, 255, 0.86); border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85), 0 12px 32px rgba(43, 37, 35, 0.14);
+}
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .tabs { background: rgba(255, 255, 255, 0.66); -webkit-backdrop-filter: blur(26px) saturate(160%); backdrop-filter: blur(26px) saturate(160%); }
+}
+.tab {
+  min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 3px; padding: 13px 20px 12px;
+  border: 0; border-radius: 18px; background: transparent; color: var(--ink); cursor: pointer; text-align: left;
+}
+.tab[aria-selected="true"] { background: #fff; box-shadow: 0 6px 18px rgba(43, 37, 35, 0.12); }
+.tname { font-size: 19px; line-height: 1.2; color: var(--ink-deep); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.tab[aria-selected="true"] .tname { color: var(--oxblood); }
+.tmeta { font-size: 12.5px; letter-spacing: 0.02em; color: var(--mute); font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.pic { aspect-ratio: 3 / 2; }
+.tier { margin: 44px 6px 0; }
+.tier-title { margin: 0; font-size: 28px; line-height: 1.15; font-weight: 400; color: var(--ink-deep); }
+.tier-note { margin: 4px 0 0; font-size: 14.5px; color: var(--mute); }
+.tier + .section { margin-top: 18px; }
+.section { margin-top: 26px; }
+.order {
+  position: absolute; top: 8px; right: 8px; min-width: 28px; height: 28px; padding: 0 8px; border-radius: 999px;
+  background: var(--ok); color: #fff; display: flex; align-items: center; justify-content: center;
+  font-size: 13.5px; font-variant-numeric: tabular-nums; box-shadow: 0 2px 8px rgba(46, 106, 75, 0.35);
+}
+.tile[data-hero="true"] { box-shadow: 0 0 0 2px var(--oxblood), var(--glass-shadow); }
+.tile[data-hero="true"] .order { background: var(--oxblood); box-shadow: 0 2px 8px rgba(146, 33, 51, 0.35); }
+.mark { gap: 5px; }
+.mark svg { flex: none; }
+.mark.hero { background: var(--oxblood); }
+.mark.now { background: var(--ink); }
+.mark.render { background: #7d7470; }
+.desc {
+  margin: 0 4px; min-height: 2.7em; font-size: 12.5px; line-height: 1.35; color: var(--mute);
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.acts { display: grid; grid-template-columns: minmax(0, 1fr) 46px; gap: 8px; }
+.star {
+  height: 44px; display: flex; align-items: center; justify-content: center; padding: 0;
+  border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.8); background: rgba(255, 255, 255, 0.5);
+  color: var(--ink); cursor: pointer;
+}
+.star[aria-pressed="true"] { background: var(--oxblood); border-color: var(--oxblood); color: #fff; }
+.count small { max-width: 860px; }
+.vhero[aria-pressed="false"] { background: rgba(255, 255, 255, 0.10); }
+.vhero[aria-pressed="true"] { background: var(--oxblood); border-color: var(--oxblood); box-shadow: 0 8px 24px rgba(146, 33, 51, 0.35); }
+.viewer-ctl { grid-template-columns: 64px minmax(0, 1.2fr) minmax(0, 1fr) 64px; width: min(660px, 100%); }
+.cap .file { margin-top: 4px; font-size: 10.5px; color: #8a817c; }
+.done-list { margin-top: 18px; }
+@media (min-width: 720px) {
+  .order { top: 10px; right: 10px; }
+  .acts { grid-template-columns: minmax(0, 1fr) 48px; gap: 10px; }
+  .star { height: 46px; }
+}
+@media (max-width: 719px) {
+  .tabs { top: 8px; gap: 4px; padding: 4px; border-radius: 20px; margin-top: 14px; }
+  .tab { padding: 10px 10px 9px; border-radius: 16px; }
+  .tname { font-size: 14px; line-height: 1.15; white-space: normal; overflow: visible; }
+  .tmeta { font-size: 11px; }
+  .tdot, .thero { display: none; }
+  .tier { margin-top: 32px; }
+  .tier-title { font-size: 23px; }
+  .tier-note { font-size: 13.5px; }
+  .desc { font-size: 11.5px; }
+  .viewer-ctl { grid-template-columns: 52px minmax(0, 1.2fr) minmax(0, 1fr) 52px; gap: 8px; }
+  .vbtn { letter-spacing: 0.1em; }
+}
+@media (hover: hover) {
+  .tab:hover:not([aria-selected="true"]) { background: rgba(255, 255, 255, 0.55); }
+  .star:hover { background: rgba(255, 255, 255, 0.78); }
+  .star[aria-pressed="true"]:hover { background: var(--oxblood-deep); }
+  .vhero[aria-pressed="true"]:hover { background: var(--oxblood-deep); }
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+"use strict";
+const CFG = {"salt": "+kA+5Lb1CZYUF/qNYIl/Jg==", "iter": 250000, "v": "0c3c9b15", "ns": "wp1", "data": "d/"};
+const app = document.getElementById("app");
+const FONT = 'Optima, "Optima Nova", Candara, "Segoe UI", "Gill Sans", "Trebuchet MS", sans-serif';
+const CHECK = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 12.5l5 5L19.5 7" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const LEFT = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const RIGHT = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const STAR_PATH = "M12 3.3l2.6 5.5 6 .8-4.4 4.1 1.1 6-5.3-2.9-5.3 2.9 1.1-6-4.4-4.1 6-.8z";
+const STAR_ON = `<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="${STAR_PATH}" fill="currentColor"/></svg>`;
+const STAR_OFF = `<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="${STAR_PATH}" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>`;
+const TITLE = "Images for the website pages";
+const PDF_NAME = "Adada-Kabbani-website-pages-selected-images.pdf";
+
+let KEY = null;   // AES key, derived from the password
+let MAN = null;   // decrypted manifest: { pages: [{slug,title,pre,cards}], images: [{n,proj,desc,folder,file,w,h,tw,th,now,render}], mail, users }
+let USER = "";
+let S = null;     // { sel: {slug: [k...]}, hero: {slug: k|null}, tab: slug }
+let sending = false;
+const thumbs = new Map();
+const fulls = new Map();
+
+function h(tag, attrs, ...kids) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v == null || v === false) continue;
+    if (k === "class") el.className = v;
+    else if (k === "html") el.innerHTML = v;
+    else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
+    else el.setAttribute(k, v === true ? "" : v);
+  }
+  for (const kid of kids.flat()) {
+    if (kid == null || kid === false) continue;
+    el.append(kid.nodeType ? kid : document.createTextNode(String(kid)));
+  }
+  return el;
+}
+const pad2 = (k) => String(k).padStart(2, "0");
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch { /* convenience only */ } },
+  remove(k) { try { localStorage.removeItem(k); } catch { /* ignore */ } },
+};
+const LOGIN_KEY = "ak-login:" + CFG.ns;
+const selKey = () => `ak-wp:${CFG.ns}:${USER}`;
+const logo = () => h("img", { class: "logo", src: "logo.svg", alt: "Adada & Kabbani", width: 93, height: 30 });
+const today = () => new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+const imgOf = (n) => MAN.images[n - 1];
+const pageBy = (slug) => MAN.pages.find((p) => p.slug === slug);
+const code = (p, k) => `${p.pre}-${pad2(k)}`;
+const cardOf = (p, k) => p.cards[k - 1];
+const totalCards = () => MAN.pages.reduce((a, p) => a + p.cards.length, 0);
+/* a set of picks: { sel: {slug: [k]}, hero: {slug: k|null} }; the hero always comes first */
+const orderedOf = (P, p) => { const s = P.sel[p.slug] || [], hk = P.hero[p.slug]; return hk ? [hk, ...s.filter((k) => k !== hk)] : s.slice(); };
+const countOf = (P) => MAN.pages.reduce((a, p) => a + (P.sel[p.slug] || []).length, 0);
+
+/* ---------- crypto ---------- */
+const b64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+async function deriveKey(pass) {
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pass.trim().toLowerCase()), "PBKDF2", false, ["deriveKey"]);
+  return crypto.subtle.deriveKey(
+    { name: "PBKDF2", salt: b64(CFG.salt), iterations: CFG.iter, hash: "SHA-256" },
+    base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+}
+async function fetchBytes(name) {
+  const r = await fetch(CFG.data + name + ".bin?v=" + CFG.v);
+  if (!r.ok) throw new Error("network");
+  return new Uint8Array(await r.arrayBuffer());
+}
+async function decrypt(buf, key) {
+  return new Uint8Array(await crypto.subtle.decrypt({ name: "AES-GCM", iv: buf.subarray(0, 12) }, key, buf.subarray(12)));
+}
+const openFile = async (name) => decrypt(await fetchBytes(name), KEY);
+function thumb(n) {
+  if (!thumbs.has(n)) {
+    const p = openFile("t" + n).then((bytes) => ({ bytes, url: URL.createObjectURL(new Blob([bytes], { type: "image/jpeg" })) }));
+    p.catch(() => thumbs.delete(n));
+    thumbs.set(n, p);
+  }
+  return thumbs.get(n);
+}
+function full(n) {
+  if (!fulls.has(n)) {
+    const p = openFile("f" + n).then((bytes) => URL.createObjectURL(new Blob([bytes], { type: "image/jpeg" })));
+    p.catch(() => fulls.delete(n));
+    fulls.set(n, p);
+  }
+  return fulls.get(n);
+}
+
+/* ---------- sign in ---------- */
+async function unlock(user, pass) {
+  const u = String(user || "").trim().toLowerCase();
+  const key = await deriveKey(pass);
+  const sealed = await fetchBytes("m");
+  let plain;
+  try { plain = await decrypt(sealed, key); } catch { throw new Error("wrong"); }
+  const man = JSON.parse(new TextDecoder().decode(plain));
+  if (!u || !Array.isArray(man.users) || !man.users.includes(u)) throw new Error("wrong");
+  man.pages.forEach((p) => { p.cards = p.cards.map(([k, n, t]) => ({ k, n, tier: t ? "also" : "top" })); });
+  KEY = key; USER = u; MAN = man;
+  store.set(LOGIN_KEY, JSON.stringify({ u, p: pass.trim().toLowerCase() }));
+}
+function card(...kids) {
+  return h("main", { class: "center" }, h("div", { class: "card glass" }, logo(), ...kids));
+}
+function showGate(message) {
+  const userIn = h("input", { id: "user", class: "input", name: "username", autocomplete: "username", autocapitalize: "none", autocorrect: "off", spellcheck: "false", "aria-describedby": "code-error" });
+  const input = h("input", { id: "code", class: "input", name: "password", type: "password", autocomplete: "current-password", "aria-describedby": "code-error" });
+  const error = h("p", { id: "code-error", class: "error", role: "alert", hidden: !message }, message || "");
+  const button = h("button", { class: "primary", type: "submit" }, "Continue");
+  const form = h("form", { class: "gate", onsubmit: async (e) => {
+    e.preventDefault();
+    if (!userIn.value.trim() || !input.value.trim() || button.disabled) return;
+    button.disabled = true; button.textContent = "Checking"; error.hidden = true;
+    try {
+      await unlock(userIn.value, input.value);
+      start();
+    } catch (err) {
+      error.textContent = err.message === "wrong" ? "That username or password is not correct." : "The page could not load. Check your connection and try again.";
+      error.hidden = false; button.disabled = false; button.textContent = "Continue";
+    }
+  } }, h("label", { class: "label", for: "user" }, "Username"), userIn,
+     h("label", { class: "label", for: "code", style: "margin-top:10px" }, "Password"), input, error, button);
+  app.replaceChildren(card(
+    h("h1", { class: "title" }, location.hash.startsWith("#r-") ? "Selected images" : TITLE),
+    h("p", { class: "lede" }, "Sign in to view the images."), form));
+}
+function signOut() {
+  store.remove(LOGIN_KEY);
+  location.replace(location.pathname + location.search);
+}
+
+/* ---------- selection state ---------- */
+function loadSel() {
+  let d = null;
+  try { d = JSON.parse(store.get(selKey()) || "null"); } catch { d = null; }
+  S = { sel: {}, hero: {}, tab: MAN.pages[0].slug };
+  for (const p of MAN.pages) {
+    const valid = new Set(p.cards.map((c) => c.k));
+    const raw = d && d.sel && Array.isArray(d.sel[p.slug]) ? d.sel[p.slug] : [];
+    S.sel[p.slug] = [...new Set(raw.filter((k) => valid.has(k)))];
+    const hk = d && d.hero ? d.hero[p.slug] : null;
+    S.hero[p.slug] = S.sel[p.slug].includes(hk) ? hk : null;
+  }
+  if (d && pageBy(d.tab)) S.tab = d.tab;
+}
+const saveSel = () => store.set(selKey(), JSON.stringify(S));
+
+/* ---------- selection page ---------- */
+let tiles = new Map(), secUI = [], tabUI = new Map(), panel, barCount, barHint, barSubmit, barError, viewerState = null;
+const io = "IntersectionObserver" in window ? new IntersectionObserver((entries) => {
+  for (const entry of entries) {
+    if (!entry.isIntersecting) continue;
+    io.unobserve(entry.target);
+    loadThumb(entry.target);
+  }
+}, { rootMargin: "800px 0px" }) : null;
+function loadThumb(img) {
+  thumb(Number(img.dataset.n)).then((t) => { img.src = t.url; }).catch(() => { if (io) setTimeout(() => io.observe(img), 3000); });
+}
+const curPage = () => pageBy(S.tab);
+
+function marksFor(im, hero) {
+  const out = [];
+  if (hero) out.push(h("span", { class: "mark hero", html: STAR_ON.replace(/width="18" height="18"/, 'width="11" height="11"') + "Hero" }));
+  if (im.now) out.push(h("span", { class: "mark now" }, "On the page now"));
+  if (im.render) out.push(h("span", { class: "mark render" }, "Render"));
+  return out;
+}
+function paintTile(k) {
+  const t = tiles.get(k);
+  if (!t) return;
+  const p = curPage(), c = cardOf(p, k), im = imgOf(c.n);
+  const order = orderedOf(S, p).indexOf(k);
+  const on = order >= 0, hero = S.hero[p.slug] === k, cd = code(p, k);
+  t.li.dataset.on = String(on);
+  t.li.dataset.hero = String(hero);
+  t.badge.hidden = !on;
+  t.badge.textContent = on ? String(order + 1) : "";
+  t.marks.replaceChildren(...marksFor(im, hero));
+  t.marks.hidden = !t.marks.childElementCount;
+  t.sel.setAttribute("aria-pressed", String(on));
+  t.sel.setAttribute("aria-label", on ? `${cd} selected, number ${order + 1}. Tap to remove.` : `Select ${cd}`);
+  t.sel.innerHTML = on ? CHECK + "Selected" : "Select";
+  t.star.setAttribute("aria-pressed", String(hero));
+  t.star.setAttribute("aria-label", hero ? `${cd} is the hero image. Tap to undo.` : `Make ${cd} the hero image`);
+  t.star.innerHTML = hero ? STAR_ON : STAR_OFF;
+}
+function tabMeta(p) {
+  const n = S.sel[p.slug].length, hk = S.hero[p.slug];
+  return [n ? `${n} selected` : "None selected", hk ? `Hero ${code(p, hk)}` : "No hero yet"];
+}
+function paintTabs() {
+  for (const p of MAN.pages) {
+    const t = tabUI.get(p.slug);
+    const [a, b] = tabMeta(p);
+    t.btn.setAttribute("aria-selected", String(p.slug === S.tab));
+    t.btn.tabIndex = p.slug === S.tab ? 0 : -1;
+    t.count.textContent = a;
+    t.hero.textContent = b;
+    t.btn.dataset.done = String(!!S.hero[p.slug] && S.sel[p.slug].length > 0);
+  }
+}
+function paintSections() {
+  const sel = new Set(S.sel[S.tab]);
+  for (const ui of secUI) ui.count.textContent = `${ui.ks.filter((k) => sel.has(k)).length} of ${ui.ks.length} selected`;
+}
+function summaryText() {
+  return MAN.pages.map((p) => {
+    const n = S.sel[p.slug].length, hk = S.hero[p.slug];
+    return `${p.title} ${n}${n ? (hk ? `, hero ${code(p, hk)}` : ", no hero") : ""}`;
+  }).join(" · ");
+}
+function paintBar() {
+  const count = countOf(S);
+  barCount.textContent = String(count);
+  barHint.textContent = sending ? "Sending to Omar. This can take up to a minute." : count ? summaryText() : "Select at least one image";
+  barSubmit.disabled = !count || sending;
+  barSubmit.textContent = sending ? "Sending" : "Submit";
+}
+function repaint() {
+  const p = curPage();
+  for (const c of p.cards) paintTile(c.k);
+  paintSections(); paintTabs(); saveSel(); paintBar();
+  barError.hidden = true;
+  if (viewerState) paintViewer();
+}
+function toggle(k) {
+  if (sending) return;
+  const s = S.sel[S.tab], i = s.indexOf(k);
+  if (i >= 0) { s.splice(i, 1); if (S.hero[S.tab] === k) S.hero[S.tab] = null; } else s.push(k);
+  repaint();
+}
+function toggleHero(k) {
+  if (sending) return;
+  if (S.hero[S.tab] === k) S.hero[S.tab] = null;
+  else { S.hero[S.tab] = k; if (!S.sel[S.tab].includes(k)) S.sel[S.tab].push(k); }
+  repaint();
+}
+function switchTab(slug, focus) {
+  if (slug === S.tab) return;
+  closeViewer();
+  S.tab = slug; saveSel();
+  paintTabs(); renderPanel();
+  const nav = document.querySelector(".tabs");
+  if (nav && panel) {
+    const y = panel.getBoundingClientRect().top + window.scrollY - nav.offsetHeight - 28;
+    if (window.scrollY > y) window.scrollTo(0, Math.max(0, y));
+  }
+  if (focus) tabUI.get(slug).btn.focus({ preventScroll: true });
+}
+function groupsOf(p) {   // consecutive cards with the same tier and project form one section
+  const out = [];
+  for (const c of p.cards) {
+    const proj = imgOf(c.n).proj, last = out[out.length - 1];
+    if (last && last.tier === c.tier && last.proj === proj) last.cards.push(c);
+    else out.push({ tier: c.tier, proj, cards: [c] });
+  }
+  return out;
+}
+const TIERS = {
+  top: { label: "Recommended", note: "The strongest images for this page." },
+  also: { label: "More options", note: "Other images that also suit this page." },
+};
+function renderPanel() {
+  const p = curPage();
+  tiles = new Map(); secUI = [];
+  const kids = [];
+  let tier = null;
+  groupsOf(p).forEach((g, gi) => {
+    if (g.tier !== tier) {
+      tier = g.tier;
+      const count = p.cards.filter((c) => c.tier === tier).length;
+      kids.push(h("div", { class: "tier" }, h("h2", { class: "tier-title" }, TIERS[tier].label),
+        h("p", { class: "tier-note" }, `${TIERS[tier].note} ${count} images.`)));
+    }
+    const grid = h("ul", { class: "grid" });
+    for (const c of g.cards) {
+      const im = imgOf(c.n), cd = code(p, c.k);
+      const pic = h("img", { alt: `${cd}, ${im.proj}, ${im.desc}`, width: im.tw, height: im.th, "data-n": im.n, decoding: "async" });
+      const badge = h("span", { class: "order", hidden: true });
+      const marks = h("span", { class: "marks", hidden: true });
+      const picBtn = h("button", { type: "button", class: "pic", "aria-label": `View ${cd} larger`, onclick: (e) => openViewer(c.k, e.currentTarget) },
+        pic, h("span", { class: "num" }, cd), badge, marks);
+      const sel = h("button", { type: "button", class: "approve", id: "sel-" + cd, onclick: () => toggle(c.k) });
+      const star = h("button", { type: "button", class: "star", id: "hero-" + cd, onclick: () => toggleHero(c.k) });
+      const li = h("li", { class: "tile glass" }, picBtn, h("p", { class: "desc" }, im.desc || im.proj), h("div", { class: "acts" }, sel, star));
+      tiles.set(c.k, { li, badge, marks, sel, star, picBtn });
+      grid.append(li);
+      if (io) io.observe(pic); else loadThumb(pic);
+    }
+    const count = h("span", { class: "sec-count" });
+    secUI.push({ count, ks: g.cards.map((c) => c.k) });
+    kids.push(h("section", { class: "section", "aria-labelledby": "g" + gi },
+      h("div", { class: "sec-head glass" },
+        h("div", { class: "sec-titles" },
+          h("p", { class: "eyebrow" }, `${TIERS[g.tier].label} · ${p.title}`),
+          h("h3", { class: "sec-name", id: "g" + gi }, g.proj)),
+        h("div", { class: "sec-side" }, count)),
+      grid));
+  });
+  panel.replaceChildren(...kids);
+  panel.setAttribute("aria-labelledby", "tab-" + p.slug);
+  for (const c of p.cards) paintTile(c.k);
+  paintSections();
+}
+function showSelection() {
+  tabUI = new Map();
+  const nav = h("div", { class: "tabs", role: "tablist", "aria-label": "Website pages", onkeydown: (e) => {
+    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+    const i = MAN.pages.findIndex((p) => p.slug === S.tab);
+    const j = (i + (e.key === "ArrowRight" ? 1 : -1) + MAN.pages.length) % MAN.pages.length;
+    e.preventDefault(); switchTab(MAN.pages[j].slug, true);
+  } });
+  for (const p of MAN.pages) {
+    const count = h("span", { class: "tcount" }), hero = h("span", { class: "thero" });
+    const btn = h("button", { type: "button", class: "tab", role: "tab", id: "tab-" + p.slug, "aria-controls": "panel", onclick: () => switchTab(p.slug) },
+      h("span", { class: "tname" }, p.title), h("span", { class: "tmeta" }, count, h("span", { class: "tdot", "aria-hidden": "true" }, " · "), hero));
+    tabUI.set(p.slug, { btn, count, hero });
+    nav.append(btn);
+  }
+  panel = h("div", { id: "panel", role: "tabpanel" });
+  barCount = h("strong", {});
+  barHint = h("small", {});
+  barSubmit = h("button", { type: "button", id: "submit", class: "submit", onclick: submit });
+  barError = h("p", { class: "error", role: "alert", hidden: true });
+  const bar = h("div", { class: "bar" },
+    h("div", { class: "bar-in" },
+      h("p", { class: "count", "aria-live": "polite" }, barCount, " selected", barHint),
+      barSubmit),
+    barError);
+  app.replaceChildren(
+    h("main", { class: "wrap" },
+      h("header", { class: "head glass" },
+        h("div", { class: "head-main" },
+          logo(),
+          h("h1", { class: "title" }, TITLE),
+          h("p", { class: "lede" }, "Choose the photographs for three pages of the website. Each tab is one page. Tap Select under every image you want on that page, and tap the star on the one you want as the hero, the large image at the top of the page. Tap an image to see it larger. When you are finished, press Submit at the bottom and your choices go to Omar.")),
+        h("div", { class: "head-side" },
+          h("span", { class: "chip" }, `${totalCards()} images · ${MAN.pages.length} pages`),
+          h("p", { class: "who" }, "Signed in as ", h("b", {}, USER), " · ",
+            h("button", { type: "button", class: "linkbtn", id: "sign-out", onclick: signOut }, "Sign out")))),
+      nav, panel),
+    bar);
+  paintTabs(); renderPanel(); paintBar();
+}
+
+/* ---------- viewer ---------- */
+function openViewer(k, opener) {
+  const img = h("img", { alt: "" });
+  const counter = h("span", { class: "vchip" });
+  const vmarks = h("span", { class: "vmarks" });
+  const project = h("p", { class: "vproject" });
+  const prev = h("button", { type: "button", class: "vbtn", "aria-label": "Previous image", html: LEFT, onclick: () => moveViewer(-1) });
+  const next = h("button", { type: "button", class: "vbtn", "aria-label": "Next image", html: RIGHT, onclick: () => moveViewer(1) });
+  const selBtn = h("button", { type: "button", class: "vbtn vapprove", id: "viewer-select", onclick: () => toggle(viewerState.k) });
+  const heroBtn = h("button", { type: "button", class: "vbtn vhero", id: "viewer-hero", onclick: () => toggleHero(viewerState.k) });
+  const close = h("button", { type: "button", class: "vbtn vclose", id: "viewer-close", onclick: closeViewer }, "Close");
+  let touchX = null;
+  const stage = h("div", { class: "viewer-stage",
+    ontouchstart: (e) => { touchX = e.touches[0] ? e.touches[0].clientX : null; },
+    ontouchend: (e) => {
+      if (touchX === null) return;
+      const dx = (e.changedTouches[0] ? e.changedTouches[0].clientX : touchX) - touchX;
+      touchX = null;
+      if (Math.abs(dx) > 48) moveViewer(dx < 0 ? 1 : -1);
+    } }, img);
+  const el = h("div", { class: "viewer", role: "dialog", "aria-modal": "true" },
+    h("div", { class: "viewer-top" }, h("div", { class: "vleft" }, counter, vmarks), close),
+    stage, project,
+    h("div", { class: "viewer-ctl" }, prev, selBtn, heroBtn, next));
+  viewerState = { k, el, img, counter, vmarks, project, prev, next, selBtn, heroBtn, opener, overflow: document.body.style.overflow, shown: null };
+  document.body.style.overflow = "hidden";
+  document.body.append(el);
+  paintViewer();
+  close.focus({ preventScroll: true });
+}
+function paintViewer() {
+  const v = viewerState, p = curPage(), c = cardOf(p, v.k), im = imgOf(c.n), cd = code(p, v.k);
+  const order = orderedOf(S, p).indexOf(v.k), on = order >= 0, hero = S.hero[p.slug] === v.k;
+  v.counter.textContent = `${cd} · ${v.k} / ${p.cards.length}`;
+  v.vmarks.replaceChildren(...marksFor(im, hero));
+  v.project.textContent = `${p.title} · ${im.proj}${im.desc ? " · " + im.desc : ""}`;
+  v.el.setAttribute("aria-label", `${cd}, ${im.proj}`);
+  v.prev.disabled = v.k === 1;
+  v.next.disabled = v.k === p.cards.length;
+  v.selBtn.setAttribute("aria-pressed", String(on));
+  v.selBtn.innerHTML = on ? CHECK + `Selected · ${order + 1}` : "Select";
+  v.heroBtn.setAttribute("aria-pressed", String(hero));
+  v.heroBtn.innerHTML = (hero ? STAR_ON : STAR_OFF) + (hero ? "Hero" : "Make hero");
+  if (v.shown === v.k) return;
+  v.shown = v.k;
+  const shown = v.k;
+  v.img.alt = `${cd}, ${im.proj}, ${im.desc}`;
+  delete v.img.dataset.full;
+  v.img.removeAttribute("src");
+  thumb(im.n).then((t) => { if (viewerState && viewerState.k === shown && !v.img.dataset.full) v.img.src = t.url; }).catch(() => {});
+  full(im.n).then((url) => { if (viewerState && viewerState.k === shown) { v.img.src = url; v.img.dataset.full = "1"; } }).catch(() => {});
+}
+function moveViewer(step) {
+  const k = viewerState.k + step;
+  if (k < 1 || k > curPage().cards.length) return;
+  viewerState.k = k;
+  paintViewer();
+}
+function closeViewer() {
+  if (!viewerState) return;
+  const { el, overflow, opener, k } = viewerState;
+  document.body.style.overflow = overflow;
+  el.remove();
+  viewerState = null;
+  const t = tiles.get(k);
+  const target = t && t.li.isConnected ? t.picBtn : opener;
+  if (target && target.isConnected) {
+    target.focus({ preventScroll: true });
+    target.scrollIntoView({ block: "nearest" });
+  }
+}
+window.addEventListener("keydown", (e) => {
+  if (!viewerState) return;
+  if (e.key === "Escape") closeViewer();
+  if (e.key === "ArrowRight") moveViewer(1);
+  if (e.key === "ArrowLeft") moveViewer(-1);
+});
+
+/* ---------- picks as text and as a link ---------- */
+function encodeSel(P) {
+  const bytes = [];
+  for (const p of MAN.pages) { const o = orderedOf(P, p); bytes.push(P.hero[p.slug] || 0, o.length, ...o); }
+  return btoa(String.fromCharCode(...bytes)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+}
+function decodeSel(str) {
+  let s = str.replace(/-/g, "+").replace(/_/g, "/");
+  while (s.length % 4) s += "=";
+  const b = [...atob(s)].map((c) => c.charCodeAt(0));
+  const P = { sel: {}, hero: {} };
+  let i = 0;
+  for (const p of MAN.pages) {
+    const hk = b[i++] || 0, n = b[i++] || 0;
+    const ks = b.slice(i, i + n).filter((k) => k >= 1 && k <= p.cards.length); i += n;
+    P.sel[p.slug] = [...new Set(ks)];
+    P.hero[p.slug] = hk && P.sel[p.slug].includes(hk) ? hk : null;
+  }
+  return P;
+}
+const fileRef = (im) => `${im.folder} / ${im.file}`;
+function listText(P) {
+  const out = [];
+  for (const p of MAN.pages) {
+    const o = orderedOf(P, p), hk = P.hero[p.slug];
+    out.push(`${p.title}: ${o.length} of ${p.cards.length} selected, ${hk ? "hero " + code(p, hk) : "no hero chosen"}`);
+    for (const k of o) out.push(`  ${code(p, k)}${k === hk ? " (hero)" : ""}  ${fileRef(imgOf(cardOf(p, k).n))}`);
+    out.push("");
+  }
+  return out.join("\n").trim();
+}
+const resultLink = (P) => `${location.origin + location.pathname}#r-${encodeSel(P)}`;
+
+/* ---------- contact sheet PDF: A4 portrait, 4 x 4 glass tiles, one website page per page run ---------- */
+const SHEET = { W: 794, H: 1123, X: 40, HEAD_Y: 36, HEAD_H: 128, GRID_Y: 178, COLS: 4, ROWS: 4, GAP: 12, TILE_W: 169.5, TILE_H: 218.2 };
+function loadImage(src) {
+  return new Promise((resolve, reject) => { const im = new Image(); im.onload = () => resolve(im); im.onerror = () => reject(new Error("image")); im.src = src; });
+}
+function rrSub(ctx, x, y, w, hh, r) {
+  ctx.moveTo(x + r, y);
+  ctx.arcTo(x + w, y, x + w, y + hh, r);
+  ctx.arcTo(x + w, y + hh, x, y + hh, r);
+  ctx.arcTo(x, y + hh, x, y, r);
+  ctx.arcTo(x, y, x + w, y, r);
+  ctx.closePath();
+}
+function rr(ctx, x, y, w, hh, r) { ctx.beginPath(); rrSub(ctx, x, y, w, hh, r); }
+function glassPanel(ctx, scale, x, y, w, hh, r, blur, offY, alpha) {
+  ctx.save();
+  ctx.beginPath(); ctx.rect(-100, -100, SHEET.W + 200, SHEET.H + 200); rrSub(ctx, x, y, w, hh, r); ctx.clip("evenodd");
+  ctx.shadowColor = `rgba(43,37,35,${alpha})`; ctx.shadowBlur = blur * scale; ctx.shadowOffsetY = offY * scale;
+  ctx.fillStyle = "#000"; rr(ctx, x, y, w, hh, r); ctx.fill();
+  ctx.restore();
+  ctx.fillStyle = "rgba(255,255,255,0.42)"; rr(ctx, x, y, w, hh, r); ctx.fill();
+  ctx.save(); rr(ctx, x, y, w, hh, r); ctx.clip();
+  ctx.fillStyle = "rgba(255,255,255,0.75)"; ctx.fillRect(x, y + 1, w, 1);
+  ctx.restore();
+  ctx.strokeStyle = "rgba(255,255,255,0.7)"; ctx.lineWidth = 1; rr(ctx, x + 0.5, y + 0.5, w - 1, hh - 1, r - 0.5); ctx.stroke();
+}
+function tracked(ctx, text, x, y, spacing, alignRight) {
+  const widths = [...text].map((ch) => ctx.measureText(ch).width);
+  const total = widths.reduce((a, b) => a + b, 0) + spacing * Math.max(0, widths.length - 1);
+  let cx = alignRight ? x - total : x;
+  [...text].forEach((ch, i) => { ctx.fillText(ch, cx, y); cx += widths[i] + spacing; });
+  return total;
+}
+function trackedWidth(ctx, text, spacing) {
+  return [...text].reduce((a, ch) => a + ctx.measureText(ch).width, 0) + spacing * Math.max(0, [...text].length - 1);
+}
+function fit(ctx, text, maxW) {
+  if (ctx.measureText(text).width <= maxW) return text;
+  let t = text;
+  while (t.length > 1 && ctx.measureText(t + "…").width > maxW) t = t.slice(0, -1);
+  return t.trimEnd() + "…";
+}
+function wrapLines(ctx, text, maxW, maxLines) {
+  const words = text.split(" ");
+  const lines = [];
+  let line = "";
+  for (const w of words) {
+    const t = line ? line + " " + w : w;
+    if (!line || ctx.measureText(t).width <= maxW) line = t;
+    else { lines.push(line); line = w; }
+  }
+  if (line) lines.push(line);
+  if (lines.length > maxLines) {
+    const keep = lines.slice(0, maxLines);
+    keep[maxLines - 1] = fit(ctx, keep[maxLines - 1] + " " + lines.slice(maxLines).join(" "), maxW);
+    if (!keep[maxLines - 1].endsWith("…")) keep[maxLines - 1] += "…";
+    return keep;
+  }
+  return lines.map((l) => fit(ctx, l, maxW));
+}
+function canvasJpeg(canvas, quality) {
+  return new Promise((resolve, reject) => canvas.toBlob((b) => (b ? b.arrayBuffer().then((ab) => resolve(new Uint8Array(ab)), reject) : reject(new Error("encode"))), "image/jpeg", quality));
+}
+function pdfFromJpegs(jpegs, pxW, pxH) {
+  const PW = 595.28, PH = 841.89;
+  const enc = new TextEncoder();
+  const parts = [], offsets = [];
+  let size = 0;
+  const push = (d) => { const bytes = typeof d === "string" ? enc.encode(d) : d; parts.push(bytes); size += bytes.length; };
+  const object = (id, dict, stream) => {
+    offsets[id] = size;
+    push(`${id} 0 obj\n${dict}\n`);
+    if (stream) { push("stream\n"); push(stream); push("\nendstream\n"); }
+    push("endobj\n");
+  };
+  const n = jpegs.length;
+  const imgId = (p) => 3 + p * 3, contentId = (p) => 4 + p * 3, pageId = (p) => 5 + p * 3;
+  push("%PDF-1.4\n");
+  push(new Uint8Array([0x25, 0xe2, 0xe3, 0xcf, 0xd3, 0x0a]));
+  object(1, "<< /Type /Catalog /Pages 2 0 R >>");
+  object(2, `<< /Type /Pages /Count ${n} /Kids [${jpegs.map((_, p) => `${pageId(p)} 0 R`).join(" ")}] >>`);
+  jpegs.forEach((jpeg, p) => {
+    object(imgId(p), `<< /Type /XObject /Subtype /Image /Width ${pxW} /Height ${pxH} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${jpeg.length} >>`, jpeg);
+    const stream = enc.encode(`q ${PW} 0 0 ${PH} 0 0 cm /Im0 Do Q\n`);
+    object(contentId(p), `<< /Length ${stream.length} >>`, stream);
+    object(pageId(p), `<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${PW} ${PH}] /Contents ${contentId(p)} 0 R /Resources << /XObject << /Im0 ${imgId(p)} 0 R >> >> >>`);
+  });
+  const count = 2 + n * 3;
+  const xref = size;
+  let table = `xref\n0 ${count + 1}\n0000000000 65535 f \n`;
+  for (let id = 1; id <= count; id += 1) table += `${String(offsets[id]).padStart(10, "0")} 00000 n \n`;
+  push(table);
+  push(`trailer\n<< /Size ${count + 1} /Root 1 0 R /Info << /Title (Adada & Kabbani approved project images) >> >>\nstartxref\n${xref}\n%%EOF\n`);
+  return new Blob(parts, { type: "application/pdf" });
+}
+
+function drawPage(ctx, scale, page, pageNo, pageCount, assets, pics, totals) {
+  const S2 = SHEET;
+  ctx.setTransform(scale, 0, 0, scale, 0, 0);
+  ctx.fillStyle = "#e6ded3"; ctx.fillRect(0, 0, S2.W, S2.H);
+  const bg = assets.bg;
+  const kk = Math.max(S2.W / bg.naturalWidth, S2.H / bg.naturalHeight);
+  ctx.drawImage(bg, (S2.W - bg.naturalWidth * kk) / 2, (S2.H - bg.naturalHeight * kk) / 2, bg.naturalWidth * kk, bg.naturalHeight * kk);
+  const hx = S2.X, hy = S2.HEAD_Y, hw = S2.W - 2 * S2.X, hh = S2.HEAD_H;
+  glassPanel(ctx, scale, hx, hy, hw, hh, 22, 30, 10, 0.10);
+  const ix = hx + 25, iy = hy + 21;
+  const lh = 22, lw = lh * (assets.logo.naturalWidth / assets.logo.naturalHeight);
+  ctx.drawImage(assets.logo, ix, iy, lw, lh);
+  ctx.textBaseline = "alphabetic";
+  ctx.font = `10px ${FONT}`;
+  const chipText = `PAGE ${pageNo} OF ${pageCount}`;
+  const chipW = trackedWidth(ctx, chipText, 1.6) + 26, chipH = 26.5;
+  const chipX = hx + hw - 25 - chipW, chipY = hy + hh - 21 - chipH;
+  ctx.fillStyle = "rgba(255,255,255,0.55)"; rr(ctx, chipX, chipY, chipW, chipH, chipH / 2); ctx.fill();
+  ctx.strokeStyle = "rgba(255,255,255,0.8)"; ctx.lineWidth = 1; rr(ctx, chipX + 0.5, chipY + 0.5, chipW - 1, chipH - 1, chipH / 2 - 0.5); ctx.stroke();
+  ctx.fillStyle = "#49413e"; tracked(ctx, chipText, chipX + 13, chipY + 17, 1.6, false);
+  const maxTitle = chipX - 24 - ix;
+  ctx.font = `24px ${FONT}`;
+  ctx.fillStyle = "#2b2523"; ctx.fillText(fit(ctx, `${page.p.title} page`, maxTitle), ix, iy + lh + 14 + 19.6);
+  ctx.font = `12px ${FONT}`; ctx.fillStyle = "#6a6461";
+  const part = page.parts > 1 ? ` · part ${page.part} of ${page.parts}` : "";
+  const hk = page.hero;
+  ctx.fillText(fit(ctx, `Website · ${page.count} of ${page.p.cards.length} selected · ${hk ? "hero " + code(page.p, hk) : "no hero chosen"}${part} · selected by ${totals.user} · ${totals.date}`, maxTitle), ix, iy + lh + 14 + 26.4 + 6 + 12.3);
+  page.ks.forEach((k, i) => {
+    const im = imgOf(cardOf(page.p, k).n), isHero = k === hk;
+    const x = S2.X + (i % S2.COLS) * (S2.TILE_W + S2.GAP);
+    const y = S2.GRID_Y + Math.floor(i / S2.COLS) * (S2.TILE_H + S2.GAP);
+    glassPanel(ctx, scale, x, y, S2.TILE_W, S2.TILE_H, 16, 22, 8, 0.09);
+    if (isHero) { ctx.strokeStyle = "#922133"; ctx.lineWidth = 2; rr(ctx, x + 1, y + 1, S2.TILE_W - 2, S2.TILE_H - 2, 15); ctx.stroke(); }
+    const wx = x + 9, wy = y + 9, ww = S2.TILE_W - 18;
+    ctx.fillStyle = "rgba(255,255,255,0.3)"; rr(ctx, wx, wy, ww, ww, 10); ctx.fill();
+    const pic = pics.get(im.n);
+    if (pic) {
+      const f = Math.min(ww / pic.naturalWidth, ww / pic.naturalHeight);
+      const dw = pic.naturalWidth * f, dh = pic.naturalHeight * f;
+      ctx.save(); rr(ctx, wx, wy, ww, ww, 10); ctx.clip();
+      ctx.drawImage(pic, wx + (ww - dw) / 2, wy + (ww - dh) / 2, dw, dh);
+      ctx.restore();
+    }
+    const tx = x + 13, tw = ww - 8, capY = wy + ww + 7;
+    ctx.font = `13px ${FONT}`; ctx.fillStyle = "#2b2523";
+    const label = `${pad2(page.start + i + 1)}  ${code(page.p, k)}`;
+    ctx.fillText(label, tx, capY + 11.7);
+    if (isHero) {
+      const lw2 = ctx.measureText(label).width;
+      ctx.font = `9px ${FONT}`;
+      const hw2 = trackedWidth(ctx, "HERO", 1.2) + 14;
+      ctx.fillStyle = "#922133"; rr(ctx, tx + lw2 + 8, capY + 1.5, hw2, 14, 7); ctx.fill();
+      ctx.fillStyle = "#ffffff"; tracked(ctx, "HERO", tx + lw2 + 15, capY + 11.6, 1.2, false);
+    }
+    ctx.font = `8.5px ${FONT}`; ctx.fillStyle = "#6a6461";
+    wrapLines(ctx, `${im.proj} · ${im.desc}`, tw, 2).forEach((line, li) => ctx.fillText(line, tx, capY + 15.6 + 2 + 8.1 + li * 11.05));
+  });
+}
+async function makeSheet(P, opts) {
+  const scale = (opts && opts.scale) || 1.6, quality = (opts && opts.quality) || 0.84;
+  const pages = [];
+  for (const p of MAN.pages) {
+    const ks = orderedOf(P, p);
+    if (!ks.length) continue;
+    const parts = Math.ceil(ks.length / 16);
+    for (let i = 0; i < parts; i += 1) pages.push({ p, ks: ks.slice(i * 16, i * 16 + 16), start: i * 16, part: i + 1, parts, count: ks.length, hero: P.hero[p.slug] });
+  }
+  const [bg, logoPng] = await Promise.all([loadImage("bg-port.jpg"), loadImage("logo.png")]);
+  const assets = { bg, logo: logoPng };
+  const totals = { date: today(), user: USER };
+  const canvas = document.createElement("canvas");
+  canvas.width = Math.round(SHEET.W * scale); canvas.height = Math.round(SHEET.H * scale);
+  const ctx = canvas.getContext("2d");
+  ctx.imageSmoothingQuality = "high";
+  const jpegs = [];
+  for (let i = 0; i < pages.length; i += 1) {
+    const pics = new Map();
+    await Promise.all(pages[i].ks.map(async (k) => {
+      const n = cardOf(pages[i].p, k).n;
+      try { const t = await thumb(n); pics.set(n, await loadImage(t.url)); } catch { /* tile drawn without its picture */ }
+    }));
+    drawPage(ctx, scale, pages[i], i + 1, pages.length, assets, pics, totals);
+    jpegs.push(await canvasJpeg(canvas, quality));
+  }
+  return pdfFromJpegs(jpegs, canvas.width, canvas.height);
+}
+async function makeSheetForEmail(P) {
+  let pdf = await makeSheet(P);
+  if (pdf.size > 9.2e6) pdf = await makeSheet(P, { scale: 1.25, quality: 0.78 });
+  return pdf.size > 9.2e6 ? null : pdf;
+}
+
+/* ---------- submit ---------- */
+const SEND_MS = 20000;   // attachment request: base time limit, plus 10 s per MB of PDF
+const LINKS_MS = 12000;  // links-only request
+const subjectLine = (P) => `Adada & Kabbani · Website page images selected by ${USER}: ` + MAN.pages.map((p) => `${p.title} ${(P.sel[p.slug] || []).length}`).join(", ");
+async function sendEmail(P, pdf) {
+  const fields = {
+    _subject: subjectLine(P),
+    _template: "table",
+    _captcha: "false",
+    "Selected by": USER,
+    "Selected": `${countOf(P)} images across ${MAN.pages.length} pages`,
+  };
+  for (const p of MAN.pages) {
+    const o = orderedOf(P, p), hk = P.hero[p.slug];
+    fields[`${p.title} hero`] = hk ? `${code(p, hk)} · ${imgOf(cardOf(p, hk).n).proj} · ${imgOf(cardOf(p, hk).n).desc}` : "Not chosen";
+    fields[`${p.title} images`] = o.length ? `${o.map((k) => code(p, k)).join(", ")} (${o.length} of ${p.cards.length})` : `None (0 of ${p.cards.length})`;
+    if (o.length) fields[`${p.title} archive files`] = o.map((k) => `${code(p, k)}: ${fileRef(imgOf(cardOf(p, k).n))}`).join(" | ");
+  }
+  fields["Contact sheet"] = resultLink(P);
+  fields["Submitted"] = new Date().toLocaleString("en-GB", { timeZone: "Asia/Riyadh" }) + " (Riyadh time)";
+  const read = async (response) => {
+    const data = await response.json().catch(() => null);
+    return { ok: response.ok && !!data && String(data.success) === "true", message: String((data && data.message) || response.status) };
+  };
+  const post = async (body, headers, ms) => {
+    const ctl = new AbortController();
+    const timer = setTimeout(() => ctl.abort(), ms);
+    try { return await read(await fetch(MAN.mail, { method: "POST", headers, body, signal: ctl.signal })); }
+    catch (e) { return { ok: false, message: e && e.name === "AbortError" ? "timeout" : String((e && e.message) || e) }; }
+    finally { clearTimeout(timer); }
+  };
+  let first = null;
+  if (pdf) {
+    const form = new FormData();
+    for (const [k, v] of Object.entries(fields)) form.append(k, v);
+    form.append("attachment", new File([pdf], PDF_NAME, { type: "application/pdf" }));
+    first = await post(form, { Accept: "application/json" }, SEND_MS + Math.round((pdf.size / 1e6) * 10000));
+    if (first.ok) return { ok: true, how: "attachment" };
+  }
+  const second = await post(JSON.stringify(fields), { "Content-Type": "application/json", Accept: "application/json" }, first && first.message === "timeout" ? 8000 : LINKS_MS);
+  return { ok: second.ok, how: "links", message: second.message, first: first && first.message };
+}
+async function submit() {
+  if (!countOf(S) || sending) return;
+  const P = JSON.parse(JSON.stringify({ sel: S.sel, hero: S.hero }));
+  sending = true; paintBar();
+  barError.hidden = true;
+  let result;
+  try {
+    let pdf = null;
+    try { pdf = await makeSheetForEmail(P); } catch { pdf = null; }
+    result = await sendEmail(P, pdf);
+  } catch (e) {
+    result = { ok: false, message: String((e && e.message) || e) };
+  }
+  window.__lastSend = result;
+  sending = false;
+  closeViewer();
+  if (result.ok) { showDone(P); return; }
+  showNotSent(P, result);
+}
+function mailAddress() {
+  try { const a = decodeURIComponent(String(MAN.mail).split("/").pop()); return /^[^@\s/]+@[^@\s/]+\.[^@\s/]+$/.test(a) ? a : null; } catch { return null; }
+}
+function shortText(P) {
+  return [`Images for the website pages, selected by ${USER}`, "",
+    ...MAN.pages.map((p) => { const o = orderedOf(P, p), hk = P.hero[p.slug]; return `${p.title}: ${o.length ? o.map((k) => code(p, k)).join(", ") : "none"}${hk ? ` (hero ${code(p, hk)})` : ""}`; }),
+    "", `Contact sheet: ${resultLink(P)}`].join("\n");
+}
+function showNotSent(P, result) {
+  const text = shortText(P);
+  const to = mailAddress();
+  const mail = to ? h("a", { class: "ghost", id: "mail-selection",
+    href: `mailto:${to}?subject=${encodeURIComponent(subjectLine(P))}&body=${encodeURIComponent(text.replace(/\n/g, "\r\n"))}` }, "Email the selection") : null;
+  const detail = result && result.message && !/^(timeout|Failed to fetch|Load failed|NetworkError.*)$/i.test(result.message) && result.message.length < 240 ? result.message : null;
+  app.replaceChildren(card(
+    h("h1", { class: "title" }, "Not sent yet"),
+    h("p", { class: "lede" }, to
+      ? "The email service did not respond. Press Try again, or send your selection to Omar from your mail app."
+      : "The email service did not respond. Press Try again in a minute."),
+    h("p", { class: "numbers sheet-text" }, text),
+    h("div", { class: "stack" },
+      h("button", { class: "primary", type: "button", id: "retry", onclick: () => { showSelection(); submit(); } }, "Try again"),
+      mail,
+      h("button", { class: "ghost", type: "button", onclick: showSelection }, "Back to the images")),
+    to ? h("p", { class: "note small" }, "If you use Email the selection, you are done once your mail app has sent it.") : null,
+    detail ? h("p", { class: "note small" }, "Service reply: " + detail) : null));
+  window.scrollTo(0, 0);
+}
+function showDone(P) {
+  app.replaceChildren(card(
+    h("div", { class: "done-mark", html: CHECK.replace(/width="16" height="16"/, 'width="30" height="30"').replace('stroke-width="2.8"', 'stroke-width="2.4"') }),
+    h("h1", { class: "title" }, "Sent. Thank you."),
+    h("p", { class: "lede" }, `${countOf(P)} images for the website pages were sent to Omar.`),
+    h("div", { class: "numbers done-list" }, ...MAN.pages.map((p) => {
+      const n = (P.sel[p.slug] || []).length, hk = P.hero[p.slug];
+      return h("p", {}, h("b", {}, p.title + ": "), n ? `${n} selected${hk ? ", hero " + code(p, hk) : ", no hero"}` : "none");
+    })),
+    h("button", { class: "ghost", type: "button", onclick: showSelection }, "Change the selection")));
+  window.scrollTo(0, 0);
+}
+
+/* ---------- selected images (link in the email) ---------- */
+function showResult(P) {
+  const error = h("p", { class: "error", role: "alert", hidden: true });
+  const download = h("button", { class: "primary", id: "download", type: "button", onclick: async () => {
+    if (download.disabled) return;
+    download.disabled = true; download.textContent = "Building"; error.hidden = true;
+    try {
+      const url = URL.createObjectURL(await makeSheet(P));
+      const link = h("a", { href: url, download: PDF_NAME });
+      document.body.append(link); link.click(); link.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 60000);
+    } catch {
+      error.textContent = "The contact sheet could not be built. Check your connection and try again."; error.hidden = false;
+    }
+    download.disabled = false; download.textContent = "Download contact sheet PDF";
+  } }, "Download contact sheet PDF");
+  const copy = h("button", { class: "ghost", type: "button", onclick: () => {
+    navigator.clipboard.writeText(listText(P)).then(() => { copy.textContent = "Copied"; }).catch(() => {});
+  } }, "Copy the list");
+  const sections = MAN.pages.filter((p) => (P.sel[p.slug] || []).length).map((p, pi) => {
+    const grid = h("ul", { class: "grid" });
+    const hk = P.hero[p.slug];
+    orderedOf(P, p).forEach((k, i) => {
+      const im = imgOf(cardOf(p, k).n);
+      const pic = h("img", { alt: `${code(p, k)}, ${im.proj}, ${im.desc}`, width: im.tw, height: im.th, "data-n": im.n });
+      grid.append(h("li", { class: "tile glass", "data-hero": String(k === hk) }, h("div", { class: "pic" }, pic, h("span", { class: "num" }, code(p, k)), h("span", { class: "order" }, String(i + 1))),
+        h("div", { class: "cap" }, h("b", {}, code(p, k) + (k === hk ? " · Hero" : "")), h("span", {}, `${im.proj} · ${im.desc}`), h("span", { class: "file" }, fileRef(im)))));
+      if (io) io.observe(pic); else loadThumb(pic);
+    });
+    return h("section", { class: "section", "aria-labelledby": "r" + pi },
+      h("div", { class: "sec-head glass" },
+        h("div", { class: "sec-titles" }, h("p", { class: "eyebrow" }, "Website page"), h("h2", { class: "sec-name", id: "r" + pi }, p.title)),
+        h("div", { class: "sec-side" }, h("span", { class: "sec-count" }, `${orderedOf(P, p).length} of ${p.cards.length} selected · ${hk ? "hero " + code(p, hk) : "no hero chosen"}`))),
+      grid);
+  });
+  app.replaceChildren(h("main", { class: "wrap", style: "padding-bottom:64px" },
+    h("header", { class: "head res-head glass" },
+      h("div", { class: "head-main" },
+        logo(),
+        h("h1", { class: "title" }, "Selected images"),
+        h("p", { class: "lede" }, `${countOf(P)} images selected for the website pages.`),
+        h("div", { class: "numbers" }, ...MAN.pages.map((p) => {
+          const o = orderedOf(P, p), hk = P.hero[p.slug];
+          return h("p", {}, h("b", {}, p.title + ": "), o.length ? o.map((k) => code(p, k) + (k === hk ? " (hero)" : "")).join(", ") : "none");
+        })),
+        error),
+      h("div", { class: "actions" }, download, copy)),
+    ...sections));
+  window.scrollTo(0, 0);
+}
+
+/* ---------- boot ---------- */
+function start() {
+  const m = location.hash.match(/^#r-([A-Za-z0-9_-]+)$/);
+  if (m) {
+    let P;
+    try { P = decodeSel(m[1]); } catch { P = { sel: {}, hero: {} }; MAN.pages.forEach((p) => { P.sel[p.slug] = []; P.hero[p.slug] = null; }); }
+    showResult(P);
+    return;
+  }
+  loadSel();
+  showSelection();
+}
+window.addEventListener("hashchange", () => { if (KEY) { closeViewer(); start(); } });
+(async () => {
+  if (!window.crypto || !crypto.subtle) {
+    app.replaceChildren(card(h("h1", { class: "title" }, TITLE), h("p", { class: "lede" }, "This browser cannot open the page. Please open the link in Safari or Chrome.")));
+    return;
+  }
+  let remembered = null;
+  try { remembered = JSON.parse(store.get(LOGIN_KEY) || "null"); } catch { remembered = null; }
+  if (remembered && remembered.u && remembered.p) {
+    app.replaceChildren(card(h("p", { class: "note", style: "margin-top:24px" }, "Loading")));
+    try { await unlock(remembered.u, remembered.p); start(); return; } catch (err) { if (err.message === "wrong") store.remove(LOGIN_KEY); }
+  }
+  showGate();
+})();
+
+</script>
+</body>
+</html>
